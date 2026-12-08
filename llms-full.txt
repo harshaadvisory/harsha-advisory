@@ -1,6 +1,6 @@
 # Harsha Advisory: isi lengkap website
 
-Sumber: https://harshaadvisory.com/ . Diperbarui 2026-11-18. Ringkasan singkat ada di https://harshaadvisory.com/llms.txt
+Sumber: https://harshaadvisory.com/ . Diperbarui 2026-12-08. Ringkasan singkat ada di https://harshaadvisory.com/llms.txt
 
 ---
 
@@ -275,6 +275,58 @@ Punya pertanyaan keuangan serupa?
 ### Setiap studi kasus dimulai dari satu diskusi
 Ceritakan keputusan yang sedang dihadapi perusahaan. Kami bantu memetakan langkah yang paling relevan.
 Jadwalkan Diskusi Awal
+
+---
+
+# Business Financial Health Check
+
+URL: https://harshaadvisory.com/cek-kesehatan-keuangan/
+
+- Beranda
+- Business Financial Health Check
+Free Business Financial Health Check
+
+## Bisnis kamu berkembang.Apakah keuangannya sehat?
+Kenali kekuatan dan area yang perlu ditingkatkan dalam pengelolaan keuangan bisnismu.
+Cek kesehatan bisnis saya
+- Gratis
+- 10 pertanyaan
+- Tanpa laporan keuangan
+Contoh hasil
+
+#### Your Financial Health Score
+Needs Improvement
+5 aspek penting
+
+### Lebih dari sekadar omzet
+Evaluasi lima bidang utama yang mendukung keputusan bisnismu.
+
+### Bagaimana cara kerjanya?
+
+#### Isi profil bisnis
+Kenali konteks usaha kamu.
+
+#### Jawab 10 pertanyaan
+Pilih sesuai kondisi saat ini.
+
+#### Lihat hasil
+Dapatkan skor dan rekomendasi awal.
+Mulai health check gratis
+Penilaian mandiri ini bukan audit atau jaminan kesehatan keuangan bisnis.
+###
+Pilih jawaban yang paling menggambarkan kondisi bisnismu saat ini.
+KembaliPertanyaan berikutnya
+Hasil assessment
+###
+Gambaran awal pengelolaan keuangan bisnismu.
+
+#### Your Financial Health Score
+
+#### Skor per aspek
+
+#### Area prioritas
+Simpan / cetak hasilUlangi assessment
+Skor didasarkan pada jawaban mandiri, bukan audit, standar resmi, atau jaminan kesehatan keuangan. Rekomendasi awal perlu ditinjau berdasarkan data aktual.
 
 ---
 

@@ -51,7 +51,8 @@ STR = {
         "f_about": "Harsha Advisory adalah firma konsultasi keuangan bisnis yang membantu pemilik usaha dan manajemen mengambil keputusan melalui analisis keuangan dan pendampingan strategis.",
         "f_services": "Layanan", "f_company": "Perusahaan", "f_contact": "Kontak",
         "f_links": [("Tentang Kami", "/tentang/"), ("Studi Kasus", "/case-studies/"), ("Insights", "/insights/"),
-                    ("Kamus Keuangan", "/kamus-keuangan/"), ("Produk Digital", "/katalog/"), ("FAQ", "/#faq"), ("Kontak", "/kontak/")],
+                    ("Kamus Keuangan", "/kamus-keuangan/"), ("Financial Health Check", "/cek-kesehatan-keuangan/"),
+                    ("Produk Digital", "/katalog/"), ("FAQ", "/#faq"), ("Kontak", "/kontak/")],
         "hours": "Senin sampai Jumat, 08.00 sampai 17.00 WITA",
         "slogan": "Bisnis yang sehat adalah bisnis yang memahami angkanya",
         "wa_chat": "Chat WhatsApp", "wa_aria": "Chat WhatsApp Harsha Advisory", "wa_contact": "Hubungi via WhatsApp",
@@ -891,6 +892,8 @@ def render(p, articles, products):
     for k, v in tokens.items():
         body = body.replace(k, v)
     body = re.sub(r"\{\{icon:(\w+)\}\}", lambda m: icon(m.group(1)), body)
+    # {{asset:/file.js}} -> /file.js?v=<hash>, untuk script khusus satu halaman.
+    body = re.sub(r"\{\{asset:(/[\w./-]+)\}\}", lambda m: versioned(m.group(1)), body)
     main = article_main(dict(p, body=body), articles) if p.get("layout") == "article" else body
     main = localize_links(main)
     p["main_html"] = main

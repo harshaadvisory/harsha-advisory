@@ -24,6 +24,7 @@ Fakta utama:
 - [Wawasan Keuangan Perusahaan](https://harshaadvisory.com/insights/): Pembahasan tentang profitabilitas, arus kas, dan pengambilan keputusan keuangan perusahaan.
 - [Kamus Keuangan Bisnis: Istilah Penting untuk Pemilik Usaha, dari BEP sampai Fractional CFO](https://harshaadvisory.com/kamus-keuangan/): Penjelasan singkat istilah keuangan bisnis dalam bahasa sederhana: arus kas, cash conversion cycle, BEP, margin laba, Fractional CFO, SBN hijau, financial wellness, dan lainnya.
 - [Templat Keuangan dan Produk Digital](https://harshaadvisory.com/katalog/): Temukan templat keuangan praktis dari Harsha Advisory. Akses katalog melalui footer website.
+- [Business Financial Health Check](https://harshaadvisory.com/cek-kesehatan-keuangan/): Kenali pengelolaan keuangan bisnis melalui assessment gratis Harsha Advisory.
 
 ## Produk digital
 - [Template Laporan Keuangan Otomatis untuk Bisnis Barang (Excel)](https://harshaadvisory.com/katalog/template-laporan-keuangan-bisnis-barang/): Catat transaksi lebih rapi, pantau keuntungan, dan pahami kondisi keuangan perusahaan dalam satu file Excel. Harga Rp 99.000.

@@ -1,0 +1,142 @@
+<!--meta
+{
+ "title": "Business Financial Health Check",
+ "description": "Kenali pengelolaan keuangan bisnis melalui assessment gratis Harsha Advisory.",
+ "path": "/cek-kesehatan-keuangan/",
+ "nav": "health-check",
+ "crumbs": [["Business Financial Health Check", null]]
+}
+-->
+<!-- data-endpoint: URL Web App Google Apps Script (berakhiran /exec), lihat _build/apps-script/README.md.
+     Jika kosong, halaman berjalan dalam mode demo: hasil dihitung di browser dan tidak disimpan. -->
+<div id="hc" class="hc" data-endpoint="">
+
+<div id="hc-home">
+  <section class="hero">
+    <div class="wrap">
+      {{crumbs}}
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Free Business Financial Health Check</span>
+          <h1>Bisnis kamu berkembang.<br>Apakah <em>keuangannya sehat?</em></h1>
+          <p class="lead">Kenali kekuatan dan area yang perlu ditingkatkan dalam pengelolaan keuangan bisnismu.</p>
+          <div class="hero-cta"><button type="button" class="btn btn-primary" data-hc-start>Cek kesehatan bisnis saya {{arrow}}</button></div>
+          <ul class="hc-trust"><li>Gratis</li><li>10 pertanyaan</li><li>Tanpa laporan keuangan</li></ul>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-board hc-sample">
+            <div class="hb-head">Contoh hasil</div>
+            <h3>Your Financial Health Score</h3>
+            <div id="hc-sample-gauge"></div>
+            <div class="hc-tag-wrap"><span class="hc-tag">Needs Improvement</span></div>
+            <div id="hc-sample-bars"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">5 aspek penting</span>
+        <h2>Lebih dari sekadar omzet</h2>
+        <p class="lead">Evaluasi lima bidang utama yang mendukung keputusan bisnismu.</p>
+      </div>
+      <div class="hc-aspects" id="hc-aspects"></div>
+    </div>
+  </section>
+
+  <section class="section bg-paper">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Bagaimana cara kerjanya?</h2>
+      </div>
+      <div class="steps hc-steps">
+        <article class="step reveal"><h3>Isi profil bisnis</h3><p>Kenali konteks usaha kamu.</p></article>
+        <article class="step reveal d1"><h3>Jawab 10 pertanyaan</h3><p>Pilih sesuai kondisi saat ini.</p></article>
+        <article class="step reveal d2"><h3>Lihat hasil</h3><p>Dapatkan skor dan rekomendasi awal.</p></article>
+      </div>
+      <div class="hero-cta hc-bottom-cta"><button type="button" class="btn btn-primary" data-hc-start>Mulai health check gratis {{arrow}}</button></div>
+      <p class="note">Penilaian mandiri ini bukan audit atau jaminan kesehatan keuangan bisnis.</p>
+    </div>
+  </section>
+</div>
+
+<section id="hc-flow" class="hc-stage bg-paper" hidden>
+  <div class="wrap wrap-narrow">
+    <div class="hc-flow-top"><span id="hc-step-label"></span><span id="hc-step-detail"></span></div>
+    <div class="hc-track hc-progress"><div id="hc-progress"></div></div>
+
+    <form id="hc-profile" class="form hc-panel">
+      <div>
+        <span class="eyebrow">Profil bisnis</span>
+        <h2>Ceritakan sedikit tentang bisnismu</h2>
+        <p class="hc-muted">Tidak perlu melampirkan laporan keuangan.</p>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="hc-business">Nama bisnis *</label><input id="hc-business" name="business" required maxlength="150" placeholder="Contoh: Kopi Harsha"></div>
+        <div class="field"><label for="hc-sector">Sektor bisnis *</label><select id="hc-sector" name="sector" required></select></div>
+        <div class="field"><label for="hc-city">Kota / lokasi *</label><input id="hc-city" name="city" required maxlength="150" placeholder="Contoh: Denpasar"></div>
+        <div class="field"><label for="hc-role">Posisi kamu *</label><select id="hc-role" name="role" required></select></div>
+        <div class="field"><label for="hc-scale">Rentang omzet bulanan (opsional)</label><select id="hc-scale" name="scale"></select></div>
+      </div>
+      <div class="hc-footer"><button type="button" class="btn btn-ghost" id="hc-home-back">Kembali</button><button class="btn btn-primary" type="submit">Lanjutkan assessment</button></div>
+    </form>
+
+    <section class="form hc-panel" id="hc-question" hidden>
+      <div class="hc-question-top"><span class="service-icon" id="hc-question-icon"></span><span class="eyebrow" id="hc-question-aspect"></span></div>
+      <h2 id="hc-question-text"></h2>
+      <p class="hc-muted">Pilih jawaban yang paling menggambarkan kondisi bisnismu saat ini.</p>
+      <div class="hc-options" id="hc-options" role="radiogroup" aria-label="Pilihan jawaban"></div>
+      <div class="hc-footer"><button type="button" class="btn btn-ghost" id="hc-question-back">Kembali</button><button type="button" class="btn btn-primary" id="hc-question-next" disabled>Pertanyaan berikutnya</button></div>
+    </section>
+
+    <form id="hc-review" class="form hc-panel" hidden>
+      <div>
+        <span class="eyebrow">Langkah terakhir</span>
+        <h2>Hasil kamu hampir siap</h2>
+        <p class="hc-muted">Semua 10 pertanyaan sudah terjawab.</p>
+      </div>
+      <div class="field"><label for="hc-challenge">Apa tantangan terbesar yang sedang kamu hadapi dalam mengelola keuangan bisnis saat ini? (opsional)</label><textarea id="hc-challenge" name="challenge" rows="4" maxlength="500" placeholder="Contoh: cash flow belum terprediksi, margin menurun..."></textarea></div>
+      <label class="hc-check" id="hc-followup-row"><input type="checkbox" name="followup" id="hc-followup"><span><strong>Saya bersedia dihubungi Harsha Advisory</strong><br><small>Opsional, untuk membahas kebutuhan bisnis. Tidak memengaruhi skor.</small></span></label>
+      <div class="form-row" id="hc-contact" hidden>
+        <div class="field"><label for="hc-name">Nama kamu *</label><input id="hc-name" name="name" maxlength="150" autocomplete="name"></div>
+        <div class="field"><label for="hc-contact-input">Email atau WhatsApp *</label><input id="hc-contact-input" name="contact" maxlength="150" placeholder="nama@bisnis.com / 08xxxxxxxxxx"></div>
+      </div>
+      <label class="hc-check" id="hc-consent-row"><input type="checkbox" name="consent"><span>Saya setuju profil bisnis dan jawaban disimpan Harsha Advisory untuk assessment dan analisis kebutuhan bisnis. Kontak hanya disimpan jika saya bersedia dihubungi.</span></label>
+      <div class="hc-hp" aria-hidden="true"><label for="hc-website">Website</label><input id="hc-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <p id="hc-demo-note" class="callout" hidden>Mode demo lokal: hasil dihitung di browser dan tidak masuk ke database. Jangan masukkan data sensitif.</p>
+      <p id="hc-error" class="hc-error" role="alert" hidden></p>
+      <div class="hc-footer"><button type="button" class="btn btn-ghost" id="hc-review-back">Kembali</button><button class="btn btn-primary" type="submit" id="hc-submit">Lihat hasil assessment</button></div>
+    </form>
+  </div>
+</section>
+
+<section id="hc-result" class="hc-stage bg-paper" hidden>
+  <div class="wrap hc-result-wrap">
+    <span class="eyebrow">Hasil assessment</span>
+    <h2 id="hc-result-title"></h2>
+    <p class="hc-muted">Gambaran awal pengelolaan keuangan bisnismu.</p>
+    <div class="hc-panel hc-result-grid">
+      <div class="hc-score">
+        <h3>Your Financial Health Score</h3>
+        <div id="hc-result-gauge"></div>
+        <div class="hc-tag-wrap"><span class="hc-tag" id="hc-result-category"></span></div>
+      </div>
+      <div><h3>Skor per aspek</h3><div id="hc-result-bars"></div></div>
+      <p id="hc-unknown" class="callout hc-full" hidden></p>
+    </div>
+    <div class="hc-panel">
+      <h3>Area prioritas</h3>
+      <div id="hc-recommendations" class="hc-recommendations"></div>
+      <p class="hc-notice" id="hc-service"></p>
+      <p id="hc-saved" class="hc-muted"></p>
+    </div>
+    <div class="hero-cta hc-actions"><button type="button" class="btn btn-primary" id="hc-print">Simpan / cetak hasil</button><button type="button" class="btn btn-ghost" data-hc-start>Ulangi assessment</button></div>
+    <p class="note">Skor didasarkan pada jawaban mandiri, bukan audit, standar resmi, atau jaminan kesehatan keuangan. Rekomendasi awal perlu ditinjau berdasarkan data aktual.</p>
+  </div>
+</section>
+
+</div>
+<script src="{{asset:/health-check.js}}" defer></script>
