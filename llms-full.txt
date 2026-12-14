@@ -161,7 +161,7 @@ Lihat bagaimana kami membantu perusahaan mengevaluasi masalah keuangan, mengiden
 Studi kasus pendampingan Dokumentasi pelatihan
 Hasil PendampinganBusiness Financial EvaluationAnonim
 
-#### Sudah punya SOP keuangan, mengapa produsen F&B ini masih menghadapi risiko kebocoran?
+#### Sudah punya SOP, apakah keuangan bisnis benar-benar aman?
 Klien: Produsen F&B
 Klien sudah memiliki SOP keuangan dan konsultan pajak, tetapi masih ada celah kontrol yang membuka risiko kebocoran. Kami mendiagnosis siklus Finance, Accounting, dan Tax, memetakan 10 skenario fraud ke kontrol spesifik, lalu menyerahkan 20 template kontrol beserta roadmap implementasi.
 Baca studi kasus produsen F&B: celah kontrol yang ditemukan dan kontrol yang diserahkan
@@ -597,12 +597,13 @@ Mendampingi penerapan secara bertahap.
 
 #### Monitoring
 Memantau dan menyempurnakan.
-Studi kasus
+Studi Kasus · Produsen F&B
 
-### Sudah punya SOP keuangan, mengapa produsen F&B ini masih menghadapi risiko kebocoran?
-Hasil PendampinganProdusen F&B · Anonim
-Klien telah memiliki kerangka SOP keuangan dan konsultan pajak, namun masih menyisakan celah kontrol yang membuka risiko kebocoran finansial. Kami memetakan siklus Finance, Accounting, dan Tax, menilai risiko per proses, lalu merancang kerangka kontrol baru beserta perangkat implementasinya.
-Salah satu celahnya: rekonsiliasi bank hanya dilakukan bulanan, sehingga selisih yang mencurigakan bisa tersembunyi berminggu-minggu. Celah ini kami temukan pada tahap Diagnose, saat memetakan siklus Finance, Accounting, dan Tax serta menilai risiko per proses. Kontrol yang kami serahkan: ambang toleransi selisih, escalation matrix, pemisahan tugas antara penyusun dan pemeriksa, serta checklist red flag harian. Target yang direncanakan: error terdeteksi dalam kurang dari 5 hari, dari sebelumnya lebih dari 5 minggu.
+### Sudah punya SOP, apakah keuangan bisnis benar-benar aman?
+Meski sudah memiliki SOP keuangan dan konsultan pajak, bisnis ini masih memiliki celah dalam pengawasan keuangan.
+Salah satu temuan kami adalah rekonsiliasi bank yang hanya dilakukan sebulan sekali. Akibatnya, selisih transaksi berisiko tidak terdeteksi selama berminggu-minggu.
+Harsha Advisory merancang sistem kontrol yang lebih baik melalui pemeriksaan harian, batas toleransi selisih, pembagian tanggung jawab, dan prosedur penanganan masalah.
+Target perbaikan: selisih transaksi dapat terdeteksi kurang dari 5 hari, dibandingkan sebelumnya yang lebih dari 5 minggu.
 8SOP Finance, Accounting & Tax dievaluasi
 15+Gap kritis teridentifikasi
 20Template kontrol dibangun
